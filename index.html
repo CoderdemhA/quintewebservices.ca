@@ -1,0 +1,79 @@
+
+<section class="section quote-section" id="quote">
+    <h2>Request a Quote</h2>
+
+    <p class="quote-intro">
+        Fill in the details below and we'll follow up with a
+        tailored quote for your home, business, or rental property.
+    </p>
+
+    <form
+        action="https://formspree.io/f/xvkrwlvb"
+        method="POST"
+        class="quote-form"
+    >
+        <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your full name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Your phone number"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="service">Service Needed *</label>
+            <select id="service" name="service" required>
+                <option value="">Select a service...</option>
+                <option>Residential Housekeeping</option>
+                <option>Commercial Janitorial</option>
+                <option>Short-Term Rental Turnover</option>
+                <option>Post-Renovation Cleanup</option>
+                <option>Wash, Dry & Fold Laundry</option>
+                <option>Laundry Delivery</option>
+                <option>Not sure — help me choose</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="details">Tell us about your space</label>
+            <textarea
+                id="details"
+                name="details"
+                rows="5"
+                placeholder="Describe your property and what you need..."
+            ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Submit Quote Request
+        </button>
+
+        <p class="form-note">
+            Your information will only be used to respond to your inquiry.
+        </p>
+    </form>
+</section>
